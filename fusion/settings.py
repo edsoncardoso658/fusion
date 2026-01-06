@@ -28,9 +28,19 @@ SECRET_KEY = os.environ.get('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['*']
+#ALLOWED_HOSTS = ['*']
 
+#Producao
+ALLOWED_HOSTS = [
+    ".railway.app",
+    "localhost",
+    "127.0.0.1",
+]
 
+#Producao
+CSRF_TRUSTED_ORIGINS = [
+    "https://*.railway.app",
+]
 # Application definition
 
 INSTALLED_APPS = [
